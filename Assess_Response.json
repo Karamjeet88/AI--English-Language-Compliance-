@@ -1,0 +1,30 @@
+{
+  "file_id": "a3cc0fed-3a6f-4dae-b47e-26a8d3af7ef3",
+  "overall_score": 90,
+  "word_count": 466,
+  "readability": 23.607205882352957,
+  "grammar_issues": 0,
+  "summary": "The writing is mostly clear and well-structured, with no grammar issues. However, there are some areas where vocabulary precision could be improved.",
+  "items": [
+    {
+      "guideline_id": "G1",
+      "guideline_text": "Grammar must be correct; no spelling mistakes.",
+      "status": "PASS",
+      "evidence": [],
+      "fixes": []
+    },
+    {
+      "guideline_id": "G2",
+      "guideline_text": "Use precise vocabulary; avoid ambiguity.",
+      "status": "WARN",
+      "evidence": [
+        "The phrase 'AI-powered system' could be more specific about the type of AI technology used.",
+        "The term 'guideline-compliant modifications' may be unclear to some readers."
+      ],
+      "fixes": [
+        "Specify the type of AI technology (e.g., 'machine learning-based system').",
+        "Clarify what is meant by 'guideline-compliant modifications' with examples."
+      ]
+    }
+  ]
+}
